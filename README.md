@@ -1,27 +1,13 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=220&section=header&text=Aaditya%20Saini&fontSize=60&fontColor=ffffff" width="100%" alt="Header banner" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+(AI-Assisted);3D+Web+Designing;Learning+AI+Automation" alt="Typing intro" />
-
+<img src="./assets/banner.svg" width="100%" alt="Aaditya Saini, Full Stack Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&color=818CF8&center=true&vCenter=true&width=700&lines=I+build+full+stack+apps;Exploring+3D+web+design;Learning+AI+automation" alt="Typing intro" />
 </div>
 
-## 🎯 About Me
+## 👨‍💻 About Me
+<div align="center"><img src="./assets/about.svg" width="90%" alt="About Aaditya: building 3D web experiences, learning AI automation and system design" /></div>
 
-```js
-const aaditya = {
-  role: "Full Stack Developer (AI-Assisted)",
-  location: "Moradabad, Uttar Pradesh, India",
-  building: ["3D Web Design"],
-  learning: ["AI Automation", "System Design", "Large-Scale Applications"],
-};
-```
-
-## 🚀 Featured Projects
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**Muzify**](https://github.com/Aaditya-Quantum-quest/Muzify) | Mobile music library app | React Native, NativeWind |
+## 🚀 Featured Project
+<div align="center"><a href="https://github.com/Aaditya-Quantum-quest/Muzify"><img src="./assets/muzify.svg" width="90%" alt="Muzify" /></a></div>
 
 ## 📬 Connect With Me
 
@@ -33,11 +19,14 @@ const aaditya = {
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,express,nestjs,tailwind,postgres,mongodb,supabase,firebase,docker,aws,linux,git,github,vscode&perline=10" alt="Tech stack icons" />
+</div>
 
-**Mobile:** React Native · NativeWind<br>
-**APIs & Auth:** REST APIs · JWT · Sessions<br>
-**AI Tools:** Claude Code · Gemini · Bolt · Lovable · Video Generation<br>
-**Design:** UI Design · 3D Development · Freepik · Pinterest
+<div align="center">
+
+![React Native](https://img.shields.io/badge/React%20Native-0891b2?style=for-the-badge&logo=react&logoColor=white) ![NativeWind](https://img.shields.io/badge/NativeWind-0ea5e9?style=for-the-badge&logo=tailwindcss&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-be185d?style=for-the-badge&logo=jsonwebtokens&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-059669?style=for-the-badge&logo=fastapi&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-c2410c?style=for-the-badge&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-4f46e5?style=for-the-badge&logo=googlegemini&logoColor=white) ![Bolt](https://img.shields.io/badge/Bolt-111827?style=for-the-badge&logo=bolt&logoColor=white) ![Lovable](https://img.shields.io/badge/Lovable-db2777?style=for-the-badge&logo=githubsponsors&logoColor=white) ![Freepik](https://img.shields.io/badge/Freepik-1d4ed8?style=for-the-badge&logo=freepik&logoColor=white) ![Pinterest](https://img.shields.io/badge/Pinterest-bd081c?style=for-the-badge&logo=pinterest&logoColor=white)
+
+UI Design · 3D Development · Video Generation · Sessions
+
 </div>
 
 ## 📊 GitHub Analytics
